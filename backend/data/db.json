@@ -1,0 +1,189 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "owner@fleet.com",
+      "name": "Fleet Owner",
+      "role": "fleet_owner",
+      "passwordHash": "$2a$10$qNRg3Zq4JrF1kWxlpJ3b9OFSmdXGxgK1AZsT0APVbbznj7R1KTg3K",
+      "createdAt": 1730000000000
+    },
+    {
+      "id": "2",
+      "email": "driver@fleet.com",
+      "name": "Demo Driver",
+      "role": "driver",
+      "passwordHash": "$2a$10$qNRg3Zq4JrF1kWxlpJ3b9OFSmdXGxgK1AZsT0APVbbznj7R1KTg3K",
+      "createdAt": 1730000000001
+    },
+    {
+      "id": "3",
+      "email": "personal@user.com",
+      "name": "Personal User",
+      "role": "personal",
+      "passwordHash": "$2a$10$qNRg3Zq4JrF1kWxlpJ3b9OFSmdXGxgK1AZsT0APVbbznj7R1KTg3K",
+      "createdAt": 1730000000002
+    },
+    {
+      "id": "1763823323534",
+      "email": "chetak@gmail.com",
+      "name": "chetu",
+      "role": "personal",
+      "passwordHash": "$2a$10$GPy573OV0.91vM7OWZ7.PuPsrqARavUvB7bSENCj/Iym.OjJFBHZq",
+      "createdAt": 1763823323534
+    },
+    {
+      "id": "1763823444583",
+      "email": "chetank@gmail.com",
+      "name": "chetank",
+      "role": "personal",
+      "createdAt": 1763823444396,
+      "passwordHash": null
+    },
+    {
+      "id": "1763823781086",
+      "email": "chetanku@gmail.com",
+      "name": "chetan k",
+      "role": "personal",
+      "passwordHash": "$2a$10$ILdWk8bkUPY/vEqEhrVBQOQvtRCsg1r6Aahrm.hRDA3kagO0SHvem",
+      "createdAt": 1763823781086
+    },
+    {
+      "id": "1763824558681",
+      "email": "chandu@gmail.com",
+      "name": "Chandu",
+      "role": "personal",
+      "passwordHash": "$2a$10$7nq4/jtKc/8MORU9TrABe.MmV3fG5TF6MsQxkVTms.WqDfdmCGAEe",
+      "createdAt": 1763824558681
+    }
+  ],
+  "otps": [],
+  "vehicles": [
+    {
+      "id": "1763824400913",
+      "owner_id": "1763823781086",
+      "vehicle_number": "KA25EX8271",
+      "vehicle_type": "two_wheeler",
+      "make": "HONDA",
+      "model": "ACTIVA",
+      "year": 2016,
+      "fuel_type": "petrol",
+      "current_mileage": 35500,
+      "insurance_expiry": "2026-11-10",
+      "service_due_date": "2025-11-10",
+      "permit_expiry": "2035-11-10",
+      "assigned_driver_id": null,
+      "status": "active",
+      "created_at": "2025-11-22T15:13:20.913Z"
+    },
+    {
+      "id": "1763824628310",
+      "owner_id": "1763824558681",
+      "vehicle_number": "24BH4661J",
+      "vehicle_type": "car",
+      "make": "SUZUKI",
+      "model": "FRONX",
+      "year": 2024,
+      "fuel_type": "petrol",
+      "current_mileage": 11000,
+      "insurance_expiry": "2027-08-15",
+      "service_due_date": "2025-12-10",
+      "permit_expiry": "2040-12-10",
+      "assigned_driver_id": null,
+      "status": "active",
+      "created_at": "2025-11-22T15:17:08.310Z"
+    }
+  ],
+  "trips": [
+    {
+      "id": "1763824443608",
+      "vehicle_id": "1763824400913",
+      "driver_id": "1763823781086",
+      "start_mileage": 35000,
+      "end_mileage": 35500,
+      "start_location": "Dharwad",
+      "end_location": "Bangalore",
+      "trip_date": "2025-11-22",
+      "fuel_consumed": 105,
+      "goods_carried": "",
+      "trip_purpose": "Dilevery",
+      "created_at": "2025-11-22T15:14:03.608Z"
+    },
+    {
+      "id": "1763824679310",
+      "vehicle_id": "1763824628310",
+      "driver_id": "1763824558681",
+      "start_mileage": 10200,
+      "end_mileage": 11000,
+      "start_location": "Dharwad",
+      "end_location": "Mumbai",
+      "trip_date": "2025-11-22",
+      "fuel_consumed": 50,
+      "goods_carried": "",
+      "trip_purpose": "FUN",
+      "created_at": "2025-11-22T15:17:59.310Z"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "1763824470016",
+      "vehicle_id": "1763824400913",
+      "user_id": "1763823781086",
+      "category": "fuel",
+      "amount": 10710,
+      "description": "Fuel",
+      "expense_date": "2025-11-22",
+      "created_at": "2025-11-22T15:14:30.016Z"
+    },
+    {
+      "id": "1763824487093",
+      "vehicle_id": "1763824400913",
+      "user_id": "1763823781086",
+      "category": "toll",
+      "amount": 2000,
+      "description": "Toll",
+      "expense_date": "2025-11-22",
+      "created_at": "2025-11-22T15:14:47.093Z"
+    },
+    {
+      "id": "1763824500900",
+      "vehicle_id": "1763824400913",
+      "user_id": "1763823781086",
+      "category": "permit",
+      "amount": 500,
+      "description": "Permit",
+      "expense_date": "2025-11-22",
+      "created_at": "2025-11-22T15:15:00.900Z"
+    },
+    {
+      "id": "1763824690516",
+      "vehicle_id": "1763824628310",
+      "user_id": "1763824558681",
+      "category": "fuel",
+      "amount": 6000,
+      "description": "Fuel",
+      "expense_date": "2025-11-22",
+      "created_at": "2025-11-22T15:18:10.516Z"
+    },
+    {
+      "id": "1763824702372",
+      "vehicle_id": "1763824628310",
+      "user_id": "1763824558681",
+      "category": "maintenance",
+      "amount": 2500,
+      "description": "Service",
+      "expense_date": "2025-11-22",
+      "created_at": "2025-11-22T15:18:22.372Z"
+    },
+    {
+      "id": "1763824712438",
+      "vehicle_id": "1763824628310",
+      "user_id": "1763824558681",
+      "category": "toll",
+      "amount": 1500,
+      "description": "Toll",
+      "expense_date": "2025-11-22",
+      "created_at": "2025-11-22T15:18:32.438Z"
+    }
+  ]
+}
